@@ -4,9 +4,28 @@
 
 * [cosmos基础概念](基础概念)
 	* [快速入门](基础概念#快速入门)
-	* [核心组件Actor和Discovery](基础概念#核心组件Actor和Discovery) 
+	* [Actor和Discovery](基础概念#Actor和Discovery) 
 		* [什么是Actor？](什么是Actor)
 		* [什么是Dicovery？](什么是Discovery)
+* [项目配置](项目配置)
+	* 创建项目
+	* Discovery配置
+		* JSON文件Discovery
+		* Etcd Discovery
+* [Actor定制]
+	* 
+
+* 部署
+	* cosmos命令
+* [应用组件](应用组件)
+	* 预制Actor
+		* 前端型Actor FrontendActor
+	* 分布式锁Redis读写器
+* [应用框架](应用框架)
+	* 游戏服务器
+		* 架构设计
+		* 使用前端FronendActor
+		* 使用连接代理ProxyActor
 * [后话]
 	* [为什么]
 
