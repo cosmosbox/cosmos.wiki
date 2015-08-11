@@ -1,10 +1,14 @@
 
 欢迎来到cosmos的世界！
 
-* cosmos基础概念
-	* [什么是Actor？](什么是Actor)
-	* 
 
+* [cosmos基础概念](基础概念)
+	* [快速入门](基础概念#快速入门)
+	* [核心组件Actor和Discovery](基础概念#核心组件Actor和Discovery) 
+		* [什么是Actor？](什么是Actor)
+		* [什么是Dicovery？](什么是Discovery)
+* [后话]
+	* [为什么]
 
 ## 有什么类似的项目?
 
