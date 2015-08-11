@@ -2,7 +2,7 @@
 欢迎来到cosmos的世界！
 
 * cosmos基础概念
-	* [什么是Actor？](what_is_actor)
+	* [什么是Actor？](什么是Actor)
 	* 
 
 
