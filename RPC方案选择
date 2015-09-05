@@ -1,0 +1,10 @@
+
+
+方案1:
+Proxy从interface创建
+
+方案2:
+DynamicObject
+
+方案3:
+类class识别
